@@ -30,3 +30,11 @@ body{
 .userFlash{
     background-color: red;
 }
+@media(max-width : 600px){
+    .btn{
+        height: 150px;
+        width: 150px;
+        border: 5px solid black;
+        
+    }
+}
